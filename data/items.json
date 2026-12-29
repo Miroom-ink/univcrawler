@@ -1,13 +1,83 @@
 [
   {
+    "id": "323911",
+    "title": "서울 2027학년도 1학기 학생예비군 전입신청 안내",
+    "campusTag": null,
+    "writer": "연대본부(서울)",
+    "date": "2026-12-29",
+    "views": 24,
+    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323911&menuNo=200317",
+    "category": "학사"
+  },
+  {
+    "id": "323782",
+    "title": "공통 2027학년도 40기 재단법인 용운장학재단 장학생 모집 안내",
+    "campusTag": null,
+    "writer": "(서울)학생지원센터",
+    "date": "2026-12-29",
+    "views": 1206,
+    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323782&menuNo=200318",
+    "category": "장학"
+  },
+  {
+    "id": "323908",
+    "title": "공통 2027 의학계열 융합 심포지엄(Magnolia Health Nexus) 학생 학술 포스터 공모 안내(~...",
+    "campusTag": null,
+    "writer": "경희의과학연구원",
+    "date": "2026-12-28",
+    "views": 145,
+    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323908&menuNo=200316",
+    "category": "일반"
+  },
+  {
+    "id": "323083",
+    "title": "국제 [교수학습개발원] 국제C 학부생을 위한 학습컨설팅 신청 안내(12-1월)",
+    "campusTag": null,
+    "writer": "교수학습개발원",
+    "date": "2026-12-28",
+    "views": 2046,
+    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323083&menuNo=200316",
+    "category": "일반"
+  },
+  {
+    "id": "323450",
+    "title": "공통 [교수학습개발원] 경희야, 대학생활 꿀팁 궁금해? 「슬기로운 경희생활」 시리즈 특강 수강 안내",
+    "campusTag": null,
+    "writer": "교수학습개발원",
+    "date": "2026-12-28",
+    "views": 1679,
+    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323450&menuNo=200316",
+    "category": "일반"
+  },
+  {
     "id": "323903",
     "title": "국제 [국제] 2027학년도 1학기 후마니타스칼리지(국제) 행정실 조교모집 공고",
     "campusTag": null,
     "writer": "후마니타스칼리지(국제)",
     "date": "2026-12-28",
-    "views": 11,
+    "views": 167,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323903&menuNo=200316",
     "category": "일반"
+  },
+  {
+    "id": "323729",
+    "title": "서울 [국제교육원(서울)] 2026-6차 겨울 정규 외국어 강좌 모집 공지",
+    "campusTag": null,
+    "writer": "국제교육원",
+    "date": "2026-12-28",
+    "views": 974,
+    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323729&menuNo=200316",
+    "category": "일반"
+  },
+  {
+    "id": "323905",
+    "title": "공통 2026학년도 동계 계절학기 성적정정기간 변경 안내",
+    "campusTag": null,
+    "writer": "교무처 학사지원팀(국제)",
+    "date": "2026-12-28",
+    "views": 631,
+    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323905&menuNo=200317",
+    "category": "학사"
   },
   {
     "id": "323895",
@@ -15,7 +85,7 @@
     "campusTag": null,
     "writer": "지구사회봉사단",
     "date": "2026-12-24",
-    "views": 460,
+    "views": 573,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323895&menuNo=200316",
     "category": "일반"
   },
@@ -25,18 +95,8 @@
     "campusTag": null,
     "writer": "미래인재센터(국제)",
     "date": "2026-12-24",
-    "views": 225,
+    "views": 268,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323894&menuNo=200316",
-    "category": "일반"
-  },
-  {
-    "id": "323887",
-    "title": "서울 [서울C] 2027-1학기 서울C 후마니타스칼리지 교육조교(TA) 모집 공고",
-    "campusTag": null,
-    "writer": "후마니타스칼리지(서울)",
-    "date": "2026-12-23",
-    "views": 426,
-    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323887&menuNo=200316",
     "category": "일반"
   },
   {
@@ -45,8 +105,18 @@
     "campusTag": null,
     "writer": "입학처(국제)",
     "date": "2026-12-23",
-    "views": 497,
+    "views": 565,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323889&menuNo=200316",
+    "category": "일반"
+  },
+  {
+    "id": "323887",
+    "title": "서울 [서울C] 2027-1학기 서울C 후마니타스칼리지 교육조교(TA) 모집 공고",
+    "campusTag": null,
+    "writer": "후마니타스칼리지(서울)",
+    "date": "2026-12-23",
+    "views": 492,
+    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323887&menuNo=200316",
     "category": "일반"
   },
   {
@@ -55,7 +125,7 @@
     "campusTag": null,
     "writer": "대외협력처(서울)",
     "date": "2026-12-23",
-    "views": 673,
+    "views": 855,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323890&menuNo=200318",
     "category": "장학"
   },
@@ -65,7 +135,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-23",
-    "views": 481,
+    "views": 605,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323888&menuNo=200318",
     "category": "장학"
   },
@@ -75,7 +145,7 @@
     "campusTag": null,
     "writer": "미래인재센터(서울)",
     "date": "2026-12-22",
-    "views": 322,
+    "views": 360,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323884&menuNo=200316",
     "category": "일반"
   },
@@ -85,7 +155,7 @@
     "campusTag": null,
     "writer": "미래인재센터(국제)",
     "date": "2026-12-22",
-    "views": 251,
+    "views": 271,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323879&menuNo=200316",
     "category": "일반"
   },
@@ -95,7 +165,7 @@
     "campusTag": null,
     "writer": "장애학생지원센터(국제)",
     "date": "2026-12-22",
-    "views": 301,
+    "views": 333,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323875&menuNo=200316",
     "category": "일반"
   },
@@ -105,7 +175,7 @@
     "campusTag": null,
     "writer": "지구사회봉사단",
     "date": "2026-12-22",
-    "views": 278,
+    "views": 307,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323874&menuNo=200316",
     "category": "일반"
   },
@@ -115,7 +185,7 @@
     "campusTag": null,
     "writer": "지구사회봉사단",
     "date": "2026-12-22",
-    "views": 229,
+    "views": 253,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323873&menuNo=200316",
     "category": "일반"
   },
@@ -125,7 +195,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-12-22",
-    "views": 3228,
+    "views": 3857,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323886&menuNo=200317",
     "category": "학사"
   },
@@ -135,7 +205,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(서울)",
     "date": "2026-12-22",
-    "views": 985,
+    "views": 1111,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323872&menuNo=200317",
     "category": "학사"
   },
@@ -145,7 +215,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-22",
-    "views": 583,
+    "views": 689,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323881&menuNo=200318",
     "category": "장학"
   },
@@ -155,7 +225,7 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-12-22",
-    "views": 815,
+    "views": 873,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323662&menuNo=200318",
     "category": "장학"
   },
@@ -165,7 +235,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-22",
-    "views": 326,
+    "views": 382,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323871&menuNo=200318",
     "category": "장학"
   },
@@ -175,29 +245,9 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-12-22",
-    "views": 1249,
+    "views": 1306,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323738&menuNo=200318",
     "category": "장학"
-  },
-  {
-    "id": "323450",
-    "title": "공통 [교수학습개발원] 경희야, 대학생활 꿀팁 궁금해? 「슬기로운 경희생활」 시리즈 특강 수강 안내",
-    "campusTag": null,
-    "writer": "교수학습개발원",
-    "date": "2026-12-21",
-    "views": 1576,
-    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323450&menuNo=200316",
-    "category": "일반"
-  },
-  {
-    "id": "323083",
-    "title": "국제 [교수학습개발원] 국제C 학부생을 위한 학습컨설팅 신청 안내(12-1월)",
-    "campusTag": null,
-    "writer": "교수학습개발원",
-    "date": "2026-12-21",
-    "views": 1912,
-    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323083&menuNo=200316",
-    "category": "일반"
   },
   {
     "id": "323868",
@@ -205,7 +255,7 @@
     "campusTag": null,
     "writer": "연대본부(국제)",
     "date": "2026-12-21",
-    "views": 766,
+    "views": 859,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323868&menuNo=200317",
     "category": "학사"
   },
@@ -215,7 +265,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-21",
-    "views": 185,
+    "views": 210,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323877&menuNo=200318",
     "category": "장학"
   },
@@ -225,7 +275,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-21",
-    "views": 900,
+    "views": 1062,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323876&menuNo=200318",
     "category": "장학"
   },
@@ -235,7 +285,7 @@
     "campusTag": null,
     "writer": "정보처",
     "date": "2026-12-18",
-    "views": 43663,
+    "views": 46153,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323858&menuNo=200316",
     "category": "일반"
   },
@@ -245,7 +295,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(서울)",
     "date": "2026-12-18",
-    "views": 1913,
+    "views": 2067,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323861&menuNo=200317",
     "category": "학사"
   },
@@ -255,7 +305,7 @@
     "campusTag": null,
     "writer": "총무팀(국제)",
     "date": "2026-12-17",
-    "views": 958,
+    "views": 1046,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323843&menuNo=200316",
     "category": "일반"
   },
@@ -265,7 +315,7 @@
     "campusTag": null,
     "writer": "총무팀(서울)",
     "date": "2026-12-17",
-    "views": 268,
+    "views": 407,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323849&menuNo=200316",
     "category": "일반"
   },
@@ -275,7 +325,7 @@
     "campusTag": null,
     "writer": "공학교육혁신센터",
     "date": "2026-12-17",
-    "views": 588,
+    "views": 646,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323844&menuNo=200316",
     "category": "일반"
   },
@@ -285,7 +335,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-12-17",
-    "views": 2164,
+    "views": 2285,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323848&menuNo=200317",
     "category": "학사"
   },
@@ -295,7 +345,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-17",
-    "views": 1508,
+    "views": 1608,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323846&menuNo=200318",
     "category": "장학"
   },
@@ -305,7 +355,7 @@
     "campusTag": null,
     "writer": "국제대학원",
     "date": "2026-12-16",
-    "views": 477,
+    "views": 505,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323832&menuNo=200316",
     "category": "일반"
   },
@@ -315,7 +365,7 @@
     "campusTag": null,
     "writer": "음악대학",
     "date": "2026-12-16",
-    "views": 402,
+    "views": 438,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323836&menuNo=200316",
     "category": "일반"
   },
@@ -325,7 +375,7 @@
     "campusTag": null,
     "writer": "미래인재센터(국제)",
     "date": "2026-12-16",
-    "views": 330,
+    "views": 351,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323840&menuNo=200316",
     "category": "일반"
   },
@@ -335,7 +385,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(서울)",
     "date": "2026-12-16",
-    "views": 1342,
+    "views": 1451,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323830&menuNo=200317",
     "category": "학사"
   },
@@ -345,7 +395,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-12-16",
-    "views": 1262,
+    "views": 1347,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323831&menuNo=200317",
     "category": "학사"
   },
@@ -355,7 +405,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-16",
-    "views": 634,
+    "views": 678,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323838&menuNo=200318",
     "category": "장학"
   },
@@ -365,7 +415,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-16",
-    "views": 558,
+    "views": 589,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323839&menuNo=200318",
     "category": "장학"
   },
@@ -375,7 +425,7 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-12-16",
-    "views": 2351,
+    "views": 2406,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323642&menuNo=200318",
     "category": "장학"
   },
@@ -385,7 +435,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-15",
-    "views": 490,
+    "views": 528,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323827&menuNo=200318",
     "category": "장학"
   },
@@ -395,7 +445,7 @@
     "campusTag": null,
     "writer": "인사처",
     "date": "2026-12-15",
-    "views": 1043,
+    "views": 1148,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323825&menuNo=200361",
     "category": "근로"
   },
@@ -405,7 +455,7 @@
     "campusTag": null,
     "writer": "음악대학",
     "date": "2026-12-15",
-    "views": 297,
+    "views": 315,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323824&menuNo=200321",
     "category": "행사"
   },
@@ -415,18 +465,8 @@
     "campusTag": null,
     "writer": "미래인재센터(서울)",
     "date": "2026-12-14",
-    "views": 716,
+    "views": 755,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323822&menuNo=200316",
-    "category": "일반"
-  },
-  {
-    "id": "323814",
-    "title": "공통 2027 의학계열 융합 심포지엄(Magnolia Health Nexus) 학생 학술 포스터 공모 안내",
-    "campusTag": null,
-    "writer": "경희의과학연구원",
-    "date": "2026-12-14",
-    "views": 686,
-    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323814&menuNo=200316",
     "category": "일반"
   },
   {
@@ -435,7 +475,7 @@
     "campusTag": null,
     "writer": "장애학생지원센터(국제)",
     "date": "2026-12-14",
-    "views": 431,
+    "views": 473,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323820&menuNo=200316",
     "category": "일반"
   },
@@ -445,7 +485,7 @@
     "campusTag": null,
     "writer": "후마니타스칼리지(서울)",
     "date": "2026-12-14",
-    "views": 1182,
+    "views": 1287,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323813&menuNo=200317",
     "category": "학사"
   },
@@ -455,7 +495,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-12-14",
-    "views": 978,
+    "views": 1010,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323816&menuNo=200317",
     "category": "학사"
   },
@@ -465,7 +505,7 @@
     "campusTag": null,
     "writer": "지구사회봉사단",
     "date": "2026-12-11",
-    "views": 551,
+    "views": 579,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323794&menuNo=200316",
     "category": "일반"
   },
@@ -475,7 +515,7 @@
     "campusTag": null,
     "writer": "심리상담센터(서울)",
     "date": "2026-12-11",
-    "views": 353,
+    "views": 368,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323790&menuNo=200316",
     "category": "일반"
   },
@@ -485,7 +525,7 @@
     "campusTag": null,
     "writer": "심리상담센터(서울)",
     "date": "2026-12-11",
-    "views": 349,
+    "views": 354,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323791&menuNo=200316",
     "category": "일반"
   },
@@ -495,7 +535,7 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-12-11",
-    "views": 689,
+    "views": 723,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323792&menuNo=200361",
     "category": "근로"
   },
@@ -505,7 +545,7 @@
     "campusTag": null,
     "writer": "미래인재센터(국제)",
     "date": "2026-12-10",
-    "views": 236,
+    "views": 241,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323784&menuNo=200316",
     "category": "일반"
   },
@@ -515,19 +555,9 @@
     "campusTag": null,
     "writer": "공학교육혁신센터",
     "date": "2026-12-10",
-    "views": 689,
+    "views": 721,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323780&menuNo=200316",
     "category": "일반"
-  },
-  {
-    "id": "323782",
-    "title": "공통 2027학년도 40기 재단법인 용운장학재단 장학생 모집 안내",
-    "campusTag": null,
-    "writer": "(서울)학생지원센터",
-    "date": "2026-12-10",
-    "views": 1146,
-    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323782&menuNo=200318",
-    "category": "장학"
   },
   {
     "id": "323762",
@@ -535,7 +565,7 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-12-10",
-    "views": 1351,
+    "views": 1471,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323762&menuNo=200361",
     "category": "근로"
   },
@@ -545,7 +575,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-12-08",
-    "views": 116,
+    "views": 118,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323752&menuNo=200320",
     "category": "교내학점교류"
   },
@@ -555,7 +585,7 @@
     "campusTag": null,
     "writer": "현장실습지원센터",
     "date": "2026-12-07",
-    "views": 943,
+    "views": 1000,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323739&menuNo=200316",
     "category": "일반"
   },
@@ -565,7 +595,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(서울)",
     "date": "2026-12-07",
-    "views": 3911,
+    "views": 3968,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323743&menuNo=200317",
     "category": "학사"
   },
@@ -575,7 +605,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-07",
-    "views": 1389,
+    "views": 1452,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323746&menuNo=200318",
     "category": "장학"
   },
@@ -585,7 +615,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-07",
-    "views": 1108,
+    "views": 1181,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323742&menuNo=200318",
     "category": "장학"
   },
@@ -595,7 +625,7 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-12-07",
-    "views": 1014,
+    "views": 1100,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323740&menuNo=200318",
     "category": "장학"
   },
@@ -605,7 +635,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-07",
-    "views": 1208,
+    "views": 1332,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323748&menuNo=200318",
     "category": "장학"
   },
@@ -615,7 +645,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-07",
-    "views": 572,
+    "views": 588,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323736&menuNo=200318",
     "category": "장학"
   },
@@ -625,7 +655,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-12-04",
-    "views": 2207,
+    "views": 2304,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323730&menuNo=200317",
     "category": "학사"
   },
@@ -635,7 +665,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-03",
-    "views": 4867,
+    "views": 4995,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323711&menuNo=200318",
     "category": "장학"
   },
@@ -645,7 +675,7 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-12-03",
-    "views": 571,
+    "views": 591,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323717&menuNo=200318",
     "category": "장학"
   },
@@ -655,7 +685,7 @@
     "campusTag": null,
     "writer": "커뮤니케이션센터",
     "date": "2026-12-03",
-    "views": 498,
+    "views": 518,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323720&menuNo=200321",
     "category": "행사"
   },
@@ -665,7 +695,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(서울)",
     "date": "2026-12-02",
-    "views": 1338,
+    "views": 1370,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323710&menuNo=200317",
     "category": "학사"
   },
@@ -675,7 +705,7 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-12-02",
-    "views": 775,
+    "views": 799,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323708&menuNo=200318",
     "category": "장학"
   },
@@ -685,7 +715,7 @@
     "campusTag": null,
     "writer": "언어교육원",
     "date": "2026-12-01",
-    "views": 569,
+    "views": 592,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323697&menuNo=200316",
     "category": "일반"
   },
@@ -695,7 +725,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(서울)",
     "date": "2026-12-01",
-    "views": 3298,
+    "views": 3454,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323699&menuNo=200317",
     "category": "학사"
   },
@@ -705,7 +735,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-12-01",
-    "views": 521,
+    "views": 537,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323707&menuNo=200318",
     "category": "장학"
   },
@@ -715,7 +745,7 @@
     "campusTag": null,
     "writer": "창업교육센터(국제)",
     "date": "2026-11-30",
-    "views": 673,
+    "views": 727,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323693&menuNo=200318",
     "category": "장학"
   },
@@ -725,7 +755,7 @@
     "campusTag": null,
     "writer": "음악대학",
     "date": "2026-11-26",
-    "views": 527,
+    "views": 547,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323668&menuNo=200321",
     "category": "행사"
   },
@@ -735,7 +765,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-11-25",
-    "views": 5232,
+    "views": 5269,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323664&menuNo=200317",
     "category": "학사"
   },
@@ -745,7 +775,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-11-25",
-    "views": 2803,
+    "views": 2828,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323663&menuNo=200317",
     "category": "학사"
   },
@@ -755,7 +785,7 @@
     "campusTag": null,
     "writer": "후마니타스칼리지(국제)",
     "date": "2026-11-25",
-    "views": 779,
+    "views": 795,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323656&menuNo=200321",
     "category": "행사"
   },
@@ -765,7 +795,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-11-24",
-    "views": 4357,
+    "views": 4384,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323646&menuNo=200317",
     "category": "학사"
   },
@@ -775,7 +805,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-11-24",
-    "views": 922,
+    "views": 952,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323644&menuNo=200318",
     "category": "장학"
   },
@@ -785,7 +815,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-11-24",
-    "views": 127,
+    "views": 133,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323647&menuNo=200320",
     "category": "교내학점교류"
   },
@@ -795,7 +825,7 @@
     "campusTag": null,
     "writer": "경희의과학연구원",
     "date": "2026-11-24",
-    "views": 536,
+    "views": 557,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323651&menuNo=200321",
     "category": "행사"
   },
@@ -805,7 +835,7 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-11-23",
-    "views": 909,
+    "views": 953,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323641&menuNo=200318",
     "category": "장학"
   },
@@ -815,7 +845,7 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-11-23",
-    "views": 881,
+    "views": 928,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323627&menuNo=200361",
     "category": "근로"
   },
@@ -825,7 +855,7 @@
     "campusTag": null,
     "writer": "후마니타스칼리지(국제)",
     "date": "2026-11-20",
-    "views": 2147,
+    "views": 2179,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323614&menuNo=200317",
     "category": "학사"
   },
@@ -850,22 +880,12 @@
     "category": "교내학점교류"
   },
   {
-    "id": "323606",
-    "title": "서울 [(서울)심리상담센터] 현장실습 준비부터 참여까지, 자기이해 및 진로탐색 지원 안내",
-    "campusTag": null,
-    "writer": "심리상담센터(서울)",
-    "date": "2026-11-19",
-    "views": 516,
-    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323606&menuNo=200316",
-    "category": "일반"
-  },
-  {
     "id": "323600",
     "title": "공통 ⭐중요⭐ 2027-1학기 국가장학금 1차 신청 안내(2026. 11. 24.(화) 09시 ~ 2027. ...",
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-11-18",
-    "views": 1417,
+    "views": 1492,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323600&menuNo=200318",
     "category": "장학"
   },
@@ -875,7 +895,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-11-18",
-    "views": 48,
+    "views": 50,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323604&menuNo=200320",
     "category": "교내학점교류"
   },
@@ -885,7 +905,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(서울)",
     "date": "2026-11-17",
-    "views": 2176,
+    "views": 2205,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323590&menuNo=200317",
     "category": "학사"
   },
@@ -895,7 +915,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-11-17",
-    "views": 57,
+    "views": 58,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323597&menuNo=200320",
     "category": "교내학점교류"
   },
@@ -905,7 +925,7 @@
     "campusTag": null,
     "writer": "경희의과학연구원",
     "date": "2026-11-17",
-    "views": 619,
+    "views": 634,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323588&menuNo=200321",
     "category": "행사"
   },
@@ -915,7 +935,7 @@
     "campusTag": null,
     "writer": "DX 추진 사무국",
     "date": "2026-11-17",
-    "views": 1636,
+    "views": 1656,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323596&menuNo=200321",
     "category": "행사"
   },
@@ -925,7 +945,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(서울)",
     "date": "2026-11-16",
-    "views": 2729,
+    "views": 2751,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323585&menuNo=200317",
     "category": "학사"
   },
@@ -955,7 +975,7 @@
     "campusTag": null,
     "writer": "후마니타스칼리지(국제)",
     "date": "2026-11-10",
-    "views": 2443,
+    "views": 2471,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323541&menuNo=200317",
     "category": "학사"
   },
@@ -975,7 +995,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-11-10",
-    "views": 56,
+    "views": 57,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323548&menuNo=200320",
     "category": "교내학점교류"
   },
@@ -1015,7 +1035,7 @@
     "campusTag": null,
     "writer": "후마니타스칼리지(서울)",
     "date": "2026-11-05",
-    "views": 3793,
+    "views": 3801,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323511&menuNo=200317",
     "category": "학사"
   },
@@ -1055,7 +1075,7 @@
     "campusTag": null,
     "writer": "우정원",
     "date": "2026-11-05",
-    "views": 571,
+    "views": 585,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323520&menuNo=200321",
     "category": "행사"
   },
@@ -1065,7 +1085,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(서울)",
     "date": "2026-11-03",
-    "views": 1542,
+    "views": 1588,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323493&menuNo=200317",
     "category": "학사"
   },
@@ -1075,7 +1095,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-11-03",
-    "views": 1571,
+    "views": 1575,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323494&menuNo=200317",
     "category": "학사"
   },
@@ -1095,7 +1115,7 @@
     "campusTag": null,
     "writer": "체육부",
     "date": "2026-11-03",
-    "views": 703,
+    "views": 718,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323495&menuNo=200321",
     "category": "행사"
   },
@@ -1105,7 +1125,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-11-02",
-    "views": 1851,
+    "views": 1881,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323461&menuNo=200361",
     "category": "근로"
   },
@@ -1135,7 +1155,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-11-02",
-    "views": 148,
+    "views": 151,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323458&menuNo=200320",
     "category": "교내학점교류"
   },
@@ -1175,7 +1195,7 @@
     "campusTag": null,
     "writer": "후마니타스칼리지(국제)",
     "date": "2026-10-29",
-    "views": 731,
+    "views": 744,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323441&menuNo=200321",
     "category": "행사"
   },
@@ -1185,7 +1205,7 @@
     "campusTag": null,
     "writer": "후마니타스칼리지(국제)",
     "date": "2026-10-28",
-    "views": 2402,
+    "views": 2426,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323425&menuNo=200317",
     "category": "학사"
   },
@@ -1195,7 +1215,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-10-28",
-    "views": 310,
+    "views": 311,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323432&menuNo=200320",
     "category": "교내학점교류"
   },
@@ -1205,18 +1225,8 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-10-27",
-    "views": 1092,
+    "views": 1096,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323418&menuNo=200317",
-    "category": "학사"
-  },
-  {
-    "id": "323417",
-    "title": "서울 2027학년도 1학기 재입학 시행 안내(서울캠퍼스)",
-    "campusTag": null,
-    "writer": "교무처 학사지원팀(서울)",
-    "date": "2026-10-27",
-    "views": 951,
-    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323417&menuNo=200317",
     "category": "학사"
   },
   {
@@ -1225,7 +1235,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-10-27",
-    "views": 79,
+    "views": 80,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323416&menuNo=200320",
     "category": "교내학점교류"
   },
@@ -1245,7 +1255,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-10-26",
-    "views": 59,
+    "views": 60,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323406&menuNo=200320",
     "category": "교내학점교류"
   },
@@ -1255,7 +1265,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-10-26",
-    "views": 109,
+    "views": 110,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323402&menuNo=200320",
     "category": "교내학점교류"
   },
@@ -1265,7 +1275,7 @@
     "campusTag": null,
     "writer": "RISE사업단(서울)",
     "date": "2026-10-26",
-    "views": 648,
+    "views": 661,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323414&menuNo=200321",
     "category": "행사"
   },
@@ -1290,22 +1300,12 @@
     "category": "교내학점교류"
   },
   {
-    "id": "323376",
-    "title": "공통 [공통] 2026학년도 동계 계절학기 수업운영 안내",
-    "campusTag": null,
-    "writer": "교무처 학사지원팀(서울)",
-    "date": "2026-10-22",
-    "views": 14446,
-    "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323376&menuNo=200317",
-    "category": "학사"
-  },
-  {
     "id": "323320",
     "title": "국제 [생활관 우정원] 2026 하반기 문화행사 :: 중간고사 간식배부 이벤트(10.19.~10.20.)",
     "campusTag": null,
     "writer": "우정원",
     "date": "2026-10-14",
-    "views": 233,
+    "views": 246,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323320&menuNo=200321",
     "category": "행사"
   },
@@ -1315,7 +1315,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-10-13",
-    "views": 4860,
+    "views": 4944,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323316&menuNo=200317",
     "category": "학사"
   },
@@ -1325,7 +1325,7 @@
     "campusTag": null,
     "writer": "음악대학",
     "date": "2026-10-08",
-    "views": 576,
+    "views": 589,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323278&menuNo=200321",
     "category": "행사"
   },
@@ -1335,7 +1335,7 @@
     "campusTag": null,
     "writer": "음악대학",
     "date": "2026-10-08",
-    "views": 551,
+    "views": 565,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323272&menuNo=200321",
     "category": "행사"
   },
@@ -1345,7 +1345,7 @@
     "campusTag": null,
     "writer": "체육부",
     "date": "2026-10-08",
-    "views": 998,
+    "views": 1013,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323271&menuNo=200321",
     "category": "행사"
   },
@@ -1355,7 +1355,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(서울)",
     "date": "2026-10-02",
-    "views": 2535,
+    "views": 2570,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323240&menuNo=200317",
     "category": "학사"
   },
@@ -1365,7 +1365,7 @@
     "campusTag": null,
     "writer": "체육부",
     "date": "2026-09-30",
-    "views": 1118,
+    "views": 1131,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323215&menuNo=200321",
     "category": "행사"
   },
@@ -1375,7 +1375,7 @@
     "campusTag": null,
     "writer": "체육부",
     "date": "2026-09-21",
-    "views": 1109,
+    "views": 1123,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323139&menuNo=200321",
     "category": "행사"
   },
@@ -1385,7 +1385,7 @@
     "campusTag": null,
     "writer": "체육부",
     "date": "2026-09-17",
-    "views": 1124,
+    "views": 1140,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323105&menuNo=200321",
     "category": "행사"
   },
@@ -1395,7 +1395,7 @@
     "campusTag": null,
     "writer": "예술디자인대학",
     "date": "2026-09-16",
-    "views": 616,
+    "views": 629,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323097&menuNo=200321",
     "category": "행사"
   },
@@ -1405,7 +1405,7 @@
     "campusTag": null,
     "writer": "음악대학",
     "date": "2026-09-09",
-    "views": 575,
+    "views": 588,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323044&menuNo=200321",
     "category": "행사"
   },
@@ -1415,7 +1415,7 @@
     "campusTag": null,
     "writer": "체육부",
     "date": "2026-09-09",
-    "views": 979,
+    "views": 993,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=323039&menuNo=200321",
     "category": "행사"
   },
@@ -1425,7 +1425,7 @@
     "campusTag": null,
     "writer": "인사처",
     "date": "2026-09-04",
-    "views": 2003,
+    "views": 2017,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322985&menuNo=200361",
     "category": "근로"
   },
@@ -1435,7 +1435,7 @@
     "campusTag": null,
     "writer": "창업보육센터(국제)",
     "date": "2026-09-03",
-    "views": 589,
+    "views": 602,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322976&menuNo=200321",
     "category": "행사"
   },
@@ -1445,7 +1445,7 @@
     "campusTag": null,
     "writer": "학군단(서울)",
     "date": "2026-09-01",
-    "views": 863,
+    "views": 876,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322959&menuNo=200321",
     "category": "행사"
   },
@@ -1465,7 +1465,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-08-20",
-    "views": 2222,
+    "views": 2239,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322827&menuNo=200361",
     "category": "근로"
   },
@@ -1475,7 +1475,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-08-19",
-    "views": 950,
+    "views": 955,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322820&menuNo=200361",
     "category": "근로"
   },
@@ -1485,7 +1485,7 @@
     "campusTag": null,
     "writer": "관재팀(국제)",
     "date": "2026-08-19",
-    "views": 1888,
+    "views": 1906,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322811&menuNo=200361",
     "category": "근로"
   },
@@ -1495,7 +1495,7 @@
     "campusTag": null,
     "writer": "입학처(서울)",
     "date": "2026-08-18",
-    "views": 1536,
+    "views": 1551,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322806&menuNo=200361",
     "category": "근로"
   },
@@ -1505,7 +1505,7 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-08-11",
-    "views": 7025,
+    "views": 7058,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322755&menuNo=200361",
     "category": "근로"
   },
@@ -1515,7 +1515,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-08-07",
-    "views": 1552,
+    "views": 1568,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322729&menuNo=200361",
     "category": "근로"
   },
@@ -1525,7 +1525,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-08-06",
-    "views": 1657,
+    "views": 1677,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322707&menuNo=200361",
     "category": "근로"
   },
@@ -1545,7 +1545,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-08-05",
-    "views": 1109,
+    "views": 1113,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322685&menuNo=200361",
     "category": "근로"
   },
@@ -1555,7 +1555,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-08-04",
-    "views": 2038,
+    "views": 2053,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322678&menuNo=200361",
     "category": "근로"
   },
@@ -1565,7 +1565,7 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-08-04",
-    "views": 1385,
+    "views": 1390,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322673&menuNo=200361",
     "category": "근로"
   },
@@ -1585,7 +1585,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-07-22",
-    "views": 1675,
+    "views": 1689,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322588&menuNo=200361",
     "category": "근로"
   },
@@ -1595,7 +1595,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-07-21",
-    "views": 1136,
+    "views": 1149,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322573&menuNo=200361",
     "category": "근로"
   },
@@ -1605,7 +1605,7 @@
     "campusTag": null,
     "writer": "관재팀(서울)",
     "date": "2026-07-16",
-    "views": 1516,
+    "views": 1529,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322542&menuNo=200361",
     "category": "근로"
   },
@@ -1615,7 +1615,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-07-16",
-    "views": 1214,
+    "views": 1227,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322546&menuNo=200361",
     "category": "근로"
   },
@@ -1625,7 +1625,7 @@
     "campusTag": null,
     "writer": "예술디자인대학",
     "date": "2026-07-14",
-    "views": 589,
+    "views": 590,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322513&menuNo=200321",
     "category": "행사"
   },
@@ -1645,7 +1645,7 @@
     "campusTag": null,
     "writer": "인사처",
     "date": "2026-06-25",
-    "views": 1976,
+    "views": 1989,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322308&menuNo=200361",
     "category": "근로"
   },
@@ -1675,7 +1675,7 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-06-11",
-    "views": 1815,
+    "views": 1828,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322185&menuNo=200361",
     "category": "근로"
   },
@@ -1695,7 +1695,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-06-10",
-    "views": 1262,
+    "views": 1275,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322163&menuNo=200361",
     "category": "근로"
   },
@@ -1725,7 +1725,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(국제)",
     "date": "2026-06-02",
-    "views": 3727,
+    "views": 3749,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322096&menuNo=200320",
     "category": "교내학점교류"
   },
@@ -1735,7 +1735,7 @@
     "campusTag": null,
     "writer": "창업보육센터(서울)",
     "date": "2026-05-27",
-    "views": 1765,
+    "views": 1779,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=322044&menuNo=200361",
     "category": "근로"
   },
@@ -1755,7 +1755,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-05-19",
-    "views": 2157,
+    "views": 2165,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=321952&menuNo=200361",
     "category": "근로"
   },
@@ -1765,7 +1765,7 @@
     "campusTag": null,
     "writer": "(서울)학생지원센터",
     "date": "2026-05-11",
-    "views": 858,
+    "views": 860,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=321882&menuNo=200318",
     "category": "장학"
   },
@@ -1775,7 +1775,7 @@
     "campusTag": null,
     "writer": "(국제)학생지원센터",
     "date": "2026-04-24",
-    "views": 3100,
+    "views": 3111,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=321752&menuNo=200318",
     "category": "장학"
   },
@@ -1785,7 +1785,7 @@
     "campusTag": null,
     "writer": "교무처 학사지원팀(서울)",
     "date": "2025-11-11",
-    "views": 2958,
+    "views": 2972,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=320347&menuNo=200317",
     "category": "학사"
   },
@@ -1825,7 +1825,7 @@
     "campusTag": null,
     "writer": "후마니타스칼리지(국제)",
     "date": "2022-03-02",
-    "views": 2667,
+    "views": 2668,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=283222&menuNo=200319",
     "category": "시간표변경"
   },
@@ -2095,7 +2095,7 @@
     "campusTag": null,
     "writer": "관리자",
     "date": "2014-01-03",
-    "views": 20280,
+    "views": 20294,
     "url": "https://www.khu.ac.kr/kor/user/bbs/BMSR00040/view.do?boardId=281093&menuNo=200321",
     "category": "행사"
   }
